@@ -1,0 +1,158 @@
+body {
+  background: linear-gradient(to bottom right, #f0fdf4, #eff6ff);
+  min-height: 100vh;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* Section box */
+.section {
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+}
+
+/* Form elements */
+label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 2px #10b98140;
+}
+
+/* Buttons */
+button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 0.375rem;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.btn-green {
+  background: #059669;
+  color: #ffffff;
+}
+
+.btn-green:hover {
+  background: #047857;
+}
+
+.btn-blue {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.btn-blue:hover {
+  background: #1d4ed8;
+}
+
+/* Alerts */
+.alert {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+}
+
+.alert-success {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.alert-warning {
+  background: #fef9c3;
+  color: #92400e;
+}
+
+/* Message history */
+.message-card {
+  background: #ffffff;
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  border-left: 4px solid #10b981;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.message-text {
+  font-size: 0.875rem;
+  color: #1f2937;
+  margin-top: 0.25rem;
+}
+
+/* API response */
+pre {
+  background: #111827;
+  color: #34d399;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  overflow-x: auto;
+}
